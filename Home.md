@@ -1,7 +1,7 @@
 # welcome to cleep wiki!
 
-cleep is a web app, the universal clipboard for all your devices!  
-copy, paste[^1] and share[^2] literally anything - images, audios, videos, texts, links, anything - securely and hassle-free to all your devices! access them anywhere: __all you need is a browser!__
+the universal clipboard for all your devices!  
+copy, paste, and share literally anything - images, audios, videos, texts, links, anything - securely and hassle-free to all your devices! access them anywhere: __all you need is a browser!__
 
 ### how do you use it?
 - \[optional\] install the [web-app](cleep.netlify.app) on your device.
@@ -27,8 +27,3 @@ _anyone_ :
 _anyone_ :  
 - who wants _minute control_ over their _cloud storage usage and their internet usage_
 - who __has a Telegram account.__ The _Saved Messages_ feature in Telegram can be used to share files and texts between devices.
-
----
-
-[^1]: only texts and links can be copied and pasted, files can not be.
-[^2]: all devices might not be compatible with this web app. check [compatibility](https://web.dev/web-share-target/#browser-support)
